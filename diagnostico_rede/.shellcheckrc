@@ -1,0 +1,4 @@
+# Configuração do ShellCheck para o projeto.
+# Permite seguir os "source" relativos à pasta do script.
+source-path=SCRIPTDIR
+external-sources=true
